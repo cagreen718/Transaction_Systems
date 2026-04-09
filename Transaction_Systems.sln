@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Transaction_Systems", "Transaction_Systems.vcxproj", "{B619C55F-CB3C-984C-15B1-838558C97058}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B619C55F-CB3C-984C-15B1-838558C97058}.Debug|x64.ActiveCfg = Debug|x64
+		{B619C55F-CB3C-984C-15B1-838558C97058}.Debug|x64.Build.0 = Debug|x64
+		{B619C55F-CB3C-984C-15B1-838558C97058}.Debug|x86.ActiveCfg = Debug|Win32
+		{B619C55F-CB3C-984C-15B1-838558C97058}.Debug|x86.Build.0 = Debug|Win32
+		{B619C55F-CB3C-984C-15B1-838558C97058}.Release|x64.ActiveCfg = Release|x64
+		{B619C55F-CB3C-984C-15B1-838558C97058}.Release|x64.Build.0 = Release|x64
+		{B619C55F-CB3C-984C-15B1-838558C97058}.Release|x86.ActiveCfg = Release|Win32
+		{B619C55F-CB3C-984C-15B1-838558C97058}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {615C91CF-1433-4123-8961-7AC3A101D6D4}
+	EndGlobalSection
+EndGlobal
